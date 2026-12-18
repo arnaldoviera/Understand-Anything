@@ -43,6 +43,9 @@
 
 ---
 
+> [!NOTE]
+> **About this fork.** It adds `/understand-artifact`, which exports the knowledge graph as one self-contained HTML page: graph by layer, search, guided tour and a detail panel per file, with the interface in Spanish. The page needs no server, so you can open it from disk, send it, or publish it as a Claude artifact and view it from any computer. Example built from the upstream demo graph: [`examples/artifact/understand-anything.html`](examples/artifact/understand-anything.html). To install this fork instead of the original: `/plugin marketplace add arnaldoviera/Understand-Anything` then `/plugin install understand-anything`.
+
 **You just joined a new team. The codebase is 200,000 lines of code. Where do you even start?**
 
 Understand Anything is a [Claude Code Plugin](https://code.claude.com/docs/en/plugins-reference#plugins-reference) that analyzes your project with a multi-agent pipeline, builds a knowledge graph of every file, function, class, and dependency, then gives you an interactive dashboard to explore it all visually. Stop reading code blind. Start seeing the big picture.
@@ -182,6 +185,9 @@ An interactive web dashboard opens with your codebase visualized as a graph — 
 
 # Share the graph as a link, or with your team (Understand Anything Cloud)
 /understand-publish
+
+# Export the graph as one self-contained HTML page (Spanish UI), e.g. a Claude artifact
+/understand-artifact
 ```
 
 ---
